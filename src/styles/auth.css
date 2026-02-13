@@ -1,0 +1,47 @@
+.auth-form {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+
+.auth-form h2 {
+text-align: center;
+margin-bottom: 10px;
+}
+
+
+.auth-form input {
+padding: 12px;
+border-radius: 10px;
+border: none;
+outline: none;
+}
+
+
+.auth-form button {
+padding: 12px;
+border-radius: 25px;
+border: none;
+background: linear-gradient(135deg,#667eea,#764ba2);
+color: white;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+
+
+.auth-form button:hover {
+transform: scale(1.02);
+}
+
+
+.auth-form button:disabled {
+background: gray;
+}
+
+
+.error {
+font-size: 12px;
+color: #ffbaba;
+}
